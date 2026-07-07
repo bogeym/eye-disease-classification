@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data & trained models (too large for git; add via .gitattributes/LFS if needed)
+data/dataset/
+models/*.h5
+models/*.keras
+
+# Outputs
+outputs/logs/
+outputs/*.png
+outputs/*.txt
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
